@@ -43,6 +43,12 @@ class CampusWelcomeWidget extends Widget
                     'primary' => true,
                 ],
                 [
+                    'label' => 'Review Enrollments',
+                    'url' => EnrollmentResource::getUrl(),
+                    'icon' => Heroicon::OutlinedClipboardDocumentCheck,
+                    'primary' => false,
+                ],
+                [
                     'label' => 'Create Course',
                     'url' => CourseResource::getUrl('create'),
                     'icon' => Heroicon::OutlinedBookOpen,
